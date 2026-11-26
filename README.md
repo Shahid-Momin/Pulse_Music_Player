@@ -18,7 +18,7 @@ per-song accent colour on every track change, and you can swipe the record sidew
 
 | Splash                                                     | Home                                                     | Now Playing                                              |
 |------------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|
-| <img src="screenshots/splashscreenPulse.jpeg" width="220"> | <img src="screenshots/homescreenPulse.jpeg" width="220"> | <img src="screenshots/nowplayingPulse.jpeg" width="220"> |
+| <img src="screenshots/splashscreenPulse.jpeg" width="220"> | <img src="screenshots/homescreenPulse.jpeg" width="220"> | <img src="screenshots/nowplayingPluse.jpeg" width="220"> |
 
 | Search                                                     | Favourites                                                  | Queue                                                   |
 |------------------------------------------------------------|-------------------------------------------------------------|---------------------------------------------------------|
