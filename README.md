@@ -132,3 +132,17 @@ If `flutter pub get` reports a version conflict with your Flutter SDK, run
 - Release APK is signed with the default debug key; add your own keystore for the Play Store.
 - Home sections use two curated search terms (`AppConstants.featuredTerm` / `popularTerm`) because
   the iTunes Search API has no "trending" endpoint.
+
+
+
+## 📥 Download APK
+
+Download and install the latest version of Pulse Music Player.
+
+[⬇️ Download Pulse Music Player v1.0.0](https://github.com/Shahid-Momin/Pulse_Music_Player/releases/tag/v1.0.0)
+
+**Installation:**
+1. Download the APK.
+2. Open the downloaded APK on your Android device.
+3. Allow installation from this source if Android asks.
+4. Install and enjoy Pulse Music Player!
